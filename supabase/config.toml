@@ -2,3 +2,6 @@ project_id = "xoqrqncofkhosjbudrzu"
 
 [functions.launch-billing]
 verify_jwt = false
+
+[functions.v5-billing]
+verify_jwt = false
