@@ -13,7 +13,7 @@ type Selection = keyof typeof catalog;
 const env = (key: string) => Deno.env.get(key) || '';
 
 async function stripe(path: string, params?: Record<string, string>, idempotencyKey?: string) {
-  const key = env('V5_STRIPE_SECRET_KEY');
+  const key = env('V5_STRIPE_SECRET_KEY') || env('STRIPE_SECRET_KEY');
   if (!/^(sk|rk)_test_/.test(key)) throw new Error('Stripe test mode is unavailable.');
   const headers = new Headers({ Authorization: 'Bearer ' + key });
   if (idempotencyKey) headers.set('Idempotency-Key', idempotencyKey);
@@ -76,7 +76,7 @@ Deno.serve(async request => {
   const signature = request.headers.get('stripe-signature');
   try {
     if (signature) {
-      const key = env('V5_STRIPE_SECRET_KEY');
+      const key = env('V5_STRIPE_SECRET_KEY') || env('STRIPE_SECRET_KEY');
       const secret = env('V5_STRIPE_WEBHOOK_SECRET');
       if (!/^(sk|rk)_test_/.test(key) || !secret.startsWith('whsec_')) {
         return reply({error:'Test webhook is not configured.'}, 503);
