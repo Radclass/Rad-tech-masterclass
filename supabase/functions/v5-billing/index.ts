@@ -128,9 +128,9 @@ Deno.serve(async request => {
     }
     if (!customer) return reply({error:'No test billing account yet.'}, 404);
     if (action === 'portal') {
-      const config = env('V5_STRIPE_PORTAL_CONFIGURATION');
-      if (!config) return reply({error:'The test cancellation portal is not configured.'}, 503);
-      const portal = await stripe('billing_portal/sessions', {customer,return_url:site.href,configuration:config});
+      const configuration = env('V5_STRIPE_PORTAL_CONFIGURATION');
+      const options = {customer,return_url:site.href,...(configuration ? {configuration} : {})};
+      const portal = await stripe('billing_portal/sessions', options);
       return reply({url:portal.url});
     }
     const subscriptions = await stripe('subscriptions?' + new URLSearchParams({customer,status:'all',limit:'100'}));
