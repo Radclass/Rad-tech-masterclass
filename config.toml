@@ -1,0 +1,4 @@
+project_id = "xoqrqncofkhosjbudrzu"
+
+[functions.launch-billing]
+verify_jwt = false

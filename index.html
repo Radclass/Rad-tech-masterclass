@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Rad Tech Masterclass</title><link rel="apple-touch-icon" href="icon.png"><style> *{box-sizing:border-box}body{margin:0;background:#110e18;color:#f5efff;font:16px system-ui}header,main{max-width:900px;margin:auto;padding:20px}h1,h2,h3{color:#e8c77b}h1{font-size:28px}small,p{line-height:1.6}nav{display:flex;flex-wrap:wrap;gap:8px}button,select,input{font:inherit;padding:12px;border-radius:10px;border:1px solid #8064a0;background:#34234b;color:white;cursor:pointer}button:hover,button:focus-visible{outline:2px solid #e8c77b}button.primary{background:#e8c77b;color:#18101f;font-weight:bold}section,.tile{background:#21182f;border:1px solid #48345e;border-radius:16px;padding:18px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.grid .tile{margin:0}.options{display:grid;gap:8px}.options button{text-align:left}.muted{color:#c4b6d7}.good{color:#91e0b3}.bad{color:#ffb0b0}.bingo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.bingo button{padding:14px 3px;min-height:65px}.marked{background:#e8c77b;color:#18101f}progress{width:100%;accent-color:#e8c77b}footer{padding:20px;color:#c4b6d7;text-align:center;font-size:12px}svg{max-width:100%;height:190px}button:disabled{opacity:.55;cursor:default}header{background:linear-gradient(140deg,#110e18,#332047);border-bottom:1px solid #8064a0}nav button{font-size:14px}section{box-shadow:0 8px 24px #0003}summary{cursor:pointer;color:#e8c77b;margin-bottom:12px}details{margin-bottom:12px}</style><header><small>LEARN THE WHY, NOT JUST THE WHAT • V3.0</small><h1>THE RAD TECH<br>MASTERCLASS</h1><nav id="nav"></nav></header><main id="app"></main><footer>Independent educational resource • Not affiliated with ARRT • Follow clinical protocols and instructor guidance.</footer><script>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Rad Tech Masterclass</title><link rel="apple-touch-icon" href="icon.png"><style> *{box-sizing:border-box}body{margin:0;background:#110e18;color:#f5efff;font:16px system-ui}header,main{max-width:900px;margin:auto;padding:20px}h1,h2,h3{color:#e8c77b}h1{font-size:28px}small,p{line-height:1.6}nav{display:flex;flex-wrap:wrap;gap:8px}button,select,input{font:inherit;padding:12px;border-radius:10px;border:1px solid #8064a0;background:#34234b;color:white;cursor:pointer}button:hover,button:focus-visible{outline:2px solid #e8c77b}button.primary{background:#e8c77b;color:#18101f;font-weight:bold}section,.tile{background:#21182f;border:1px solid #48345e;border-radius:16px;padding:18px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.grid .tile{margin:0}.options{display:grid;gap:8px}.options button{text-align:left}.muted{color:#c4b6d7}.good{color:#91e0b3}.bad{color:#ffb0b0}.bingo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.bingo button{padding:14px 3px;min-height:65px}.marked{background:#e8c77b;color:#18101f}progress{width:100%;accent-color:#e8c77b}footer{padding:20px;color:#c4b6d7;text-align:center;font-size:12px}svg{max-width:100%;height:190px}button:disabled{opacity:.55;cursor:default}header{background:linear-gradient(140deg,#110e18,#332047);border-bottom:1px solid #8064a0}nav button{font-size:14px}section{box-shadow:0 8px 24px #0003}summary{cursor:pointer;color:#e8c77b;margin-bottom:12px}details{margin-bottom:12px}</style><header><small>LEARN THE WHY, NOT JUST THE WHAT • LAUNCH EDITION</small><h1>THE RAD TECH<br>MASTERCLASS</h1><nav id="nav"></nav></header><main id="app"></main><p id="sync-status" role="status" class="muted" style="text-align:center"></p><footer>Independent educational resource • Not affiliated with ARRT • Follow clinical protocols and instructor guidance.</footer><script src="launch-progress.js"></script><script>
 const Q=[
 ['Safety','Which action reduces occupational exposure from scatter?',['Increase distance from patient','Increase field size','Stand closer to tube','Remove shielding'],'0','Distance reduces exposure; use appropriate shielding and minimize time.'],
 ['Safety','What is the primary purpose of collimation?',['Increase scatter','Limit irradiated tissue','Increase motion','Change SID'],1,'Restricting the beam reduces irradiated tissue and scatter.'],
@@ -23,9 +23,18 @@ const Q=[
 Q.push(...[["Physics", "What is the mAs for 200 mA and 0.05 seconds?", ["10", "100", "4", "40"], 0, "Multiply current by time: 200 \u00d7 0.05 = 10 mAs."], ["Physics", "SID is 100 cm and OID is 10 cm. What is SOD?", ["90 cm", "110 cm", "10 cm", "100 cm"], 0, "SOD = SID \u2212 OID."], ["Physics", "Which change reduces geometric unsharpness?", ["Larger focal spot", "Greater OID", "Smaller focal spot", "Shorter SOD"], 2, "A smaller focal spot reduces geometric blur."], ["Safety", "Which combination describes occupational protection principles?", ["Time, distance, shielding", "Time, mAs, OID", "kVp, SID, grid", "Motion, contrast, density"], 0, "Minimize time, maximize distance and use appropriate shielding."], ["Positioning", "Which anatomy is targeted by an AP open-mouth cervical projection?", ["Dens and C1\u2013C2", "C7\u2013T1 only", "Sacrum", "Thoracic pedicles"], 0, "The open-mouth projection demonstrates the dens and lateral masses of C1."], ["Positioning", "A scapular Y projection helps assess which relationship?", ["Humeral head to glenoid", "Radius to ulna", "Patella to tibia", "Talus to calcaneus"], 0, "The scapular Y helps evaluate glenohumeral alignment."], ["Patient care", "A patient feels faint while standing. What is the priority?", ["Finish exposure", "Prevent a fall and summon assistance", "Increase kVp", "Ask them to walk"], 1, "Protect the patient from injury and follow emergency procedures."]]);
 const lessons=[['PA chest','Upright, anterior chest against receptor; shoulders forward.','Perpendicular to T7, commonly 72-inch SID.','Expose on full inspiration when instructed. Include apices and costophrenic angles; assess rotation and scapular clearance.'],['AP knee','Supine or seated, leg extended if safe; align femoral condyles.','Center about 1/2 inch below patellar apex; angle per anatomy and protocol.','Include distal femur, proximal tibia/fibula and joint space.'],['Lateral elbow','Flex 90 degrees if tolerated; shoulder, elbow and wrist in same plane.','Perpendicular to elbow joint.','Assess superimposed epicondyles and olecranon profile. Do not force injured joints.'],['PA hand','Palm flat, fingers extended and slightly separated.','Perpendicular to third MCP joint.','Include fingertips through distal radius and ulna; check rotation.'],['AP pelvis','Supine, pelvis without rotation; internally rotate legs 15–20 degrees only if safe.','Midway between ASIS level and pubic symphysis.','Include entire pelvis and proximal femora. Avoid rotation with suspected fracture.'],['AP abdomen','Supine, midsagittal plane centered.','For routine KUB, center at iliac crests; adapt coverage to indication.','Expose on suspended expiration if possible; include urinary tract as required.']];
 const bones=[['Radius','Forearm bone on thumb side'],['Ulna','Forearm bone on little-finger side'],['Femur','Long bone of thigh'],['Tibia','Larger medial lower-leg bone'],['Fibula','Slender lateral lower-leg bone'],['Patella','Sesamoid bone anterior to knee'],['Humerus','Upper-arm bone'],['Scapula','Shoulder blade'],['Clavicle','Collarbone'],['Calcaneus','Heel bone'],['Talus','Ankle bone articulating with tibia'],['Sternum','Breastbone']];
-let state={attempts:0,correct:0,lessons:[],games:0,exams:[]};let persistent=true;try{state={...state,...JSON.parse(localStorage.getItem('radtech-v1')||'{}')}}catch(e){persistent=false}function save(){try{localStorage.setItem('radtech-v1',JSON.stringify(state))}catch(e){persistent=false}}const app=document.querySelector('#app');let timer=null,session=null;const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};function stop(){clearInterval(timer);timer=null}function page(p){stop();session=null;({Home:home,Lessons:lessonPage,Practice:practice,Exam:examPage,'Bone Bingo':bingo,'Name That Bone':nameBone,Progress:progressPage,Mnemonics:mnemonicPage,'Daily Challenge':dailyPage,'Visual Lab':visualPage,'Cosmic Study':cosmicPage}[p])()}document.querySelector('#nav').innerHTML=['Home','Lessons','Practice','Exam','Bone Bingo','Name That Bone','Progress','Mnemonics','Daily Challenge','Visual Lab','Cosmic Study'].map(p=>`<button onclick="page('${p}')">${p}</button>`).join('');function home(){app.innerHTML=`<section><h2>Future RT(R) loading...</h2><p>Build confidence one projection, one question and one clinical skill at a time.</p><button class="primary" onclick="page('Practice')">Start studying</button></section><div class="grid"><div class="tile"><h3>${Q.length}</h3>Original questions</div><div class="tile"><h3>${lessons.length}</h3>Positioning lessons</div><div class="tile"><h3>${state.lessons.length}/${lessons.length}</h3>Lessons completed</div></div><section><h3>Choose your training</h3><p>Practice by topic, take a timed exam, or reinforce anatomy with two games.</p></section>`}function lessonPage(){app.innerHTML='<h2>Positioning lab</h2>'+lessons.map((l,i)=>`<section><h3>${l[0]}</h3><p><b>Position:</b> ${l[1]}</p><p><b>Central ray:</b> ${l[2]}</p><p><b>Evaluation:</b> ${l[3]}</p><button onclick="complete(${i})" ${state.lessons.includes(i)?'disabled':''}>${state.lessons.includes(i)?'Completed':'Mark complete'}</button></section>`).join('')}function complete(i){if(!state.lessons.includes(i))state.lessons.push(i);save();lessonPage()}function practice(){app.innerHTML='<h2>Practice by topic</h2>'+['All','Safety','Physics','Positioning','Patient care'].map(t=>`<button onclick="start('${t}',false)">${t}</button> `).join('')}function examPage(){app.innerHTML='<section><h2>Timed mock exam</h2><p>All available questions • 20 minutes • Results and explanations after submission. This is a short practice exam, not a full registry simulation.</p><button class="primary" onclick="start(\'All\',true)">Begin exam</button></section>'}function start(topic,timed){stop();session={qs:shuffle(Q.filter(q=>topic==='All'||q[0]===topic)),i:0,answers:[],timed,deadline:Date.now()+1200000};showQ();if(timed)timer=setInterval(()=>{if(!session)return;let n=Math.max(0,Math.ceil((session.deadline-Date.now())/1000));let el=document.querySelector('#clock');if(el)el.textContent=Math.floor(n/60)+':'+String(n%60).padStart(2,'0');if(!n)finish()},250)}function showQ(){let s=session,q=s.qs[s.i];app.innerHTML=`<section><div class="muted">${q[0]} • Question ${s.i+1}/${s.qs.length} <b id="clock">${s.timed?'20:00':''}</b></div><progress max="${s.qs.length}" value="${s.i}"></progress><h2>${q[1]}</h2><div class="options">${q[2].map((a,i)=>`<button onclick="answer(${i})">${a}</button>`).join('')}</div><div id="feedback"></div></section>`}function answer(i){let s=session;if(s.answers.length>s.i)return;let q=s.qs[s.i];s.answers.push(i);if(s.timed){next();return}state.attempts++;if(i===Number(q[3]))state.correct++;save();document.querySelectorAll('.options button').forEach(b=>b.disabled=true);document.querySelector('#feedback').innerHTML=`<p class="${i===Number(q[3])?'good':'bad'}">${i===Number(q[3])?'Correct!':'Correct answer: '+q[2][q[3]]}</p><p>${q[4]}</p><button class="primary" onclick="next()">Next</button>`}function next(){session.i++;if(session.i>=session.qs.length)finish();else showQ()}function finish(){stop();let s=session;if(!s)return;let correct=s.qs.filter((q,i)=>s.answers[i]===Number(q[3])).length;if(s.timed){state.attempts+=s.answers.length;state.correct+=correct;state.exams.push({score:correct,total:s.qs.length,date:new Date().toLocaleDateString()});save()}app.innerHTML=`<section><h2>Results: ${correct}/${s.qs.length}</h2><p>${Math.round(correct/s.qs.length*100)}% • ${s.answers.length} answered</p></section>`+s.qs.map((q,i)=>`<section><b>${q[1]}</b><p class="${s.answers[i]===Number(q[3])?'good':'bad'}">Your answer: ${q[2][s.answers[i]]||'Unanswered'}</p><p>Correct: ${q[2][q[3]]}. ${q[4]}</p></section>`).join('');session=null}
+let state={attempts:0,correct:0,lessons:[],games:0,exams:[]};let persistent=true;try{state={...state,...JSON.parse(localStorage.getItem('radtech-v1')||'{}')}}catch(e){persistent=false}function save(){try{localStorage.setItem('radtech-v1',JSON.stringify(state))}catch(e){persistent=false}}const app=document.querySelector('#app');let timer=null,session=null;const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};function stop(){clearInterval(timer);timer=null}function page(p){stop();session=null;({Home:home,Lessons:lessonPage,Practice:practice,Exam:examPage,'Bone Bingo':bingo,'Name That Bone':nameBone,Progress:progressPage,Mnemonics:mnemonicPage,'Daily Challenge':dailyPage,'Visual Lab':visualPage,'Cosmic Study':cosmicPage}[p])()}document.querySelector('#nav').innerHTML=['Home','Lessons','Practice','Exam','Bone Bingo','Name That Bone','Progress','Mnemonics','Daily Challenge','Visual Lab','Cosmic Study'].map(p=>`<button onclick="page('${p}')">${p}</button>`).join('');function home(){app.innerHTML=`<section><h2>Future RT(R) loading...</h2><p>Build confidence one projection, one question and one clinical skill at a time.</p><button class="primary" onclick="page('Practice')">Start studying</button></section><div class="grid"><div class="tile"><h3>${Q.length}</h3>Original questions</div><div class="tile"><h3>${lessons.length}</h3>Positioning lessons</div><div class="tile"><h3>${state.lessons.length}/${lessons.length}</h3>Lessons completed</div></div><section><h3>Choose your training</h3><p>Practice by topic, take a timed exam, or reinforce anatomy with two games.</p></section>`}function lessonPage(){app.innerHTML='<h2>Positioning lab</h2>'+lessons.map((l,i)=>`<section><h3>${l[0]}</h3><p><b>Position:</b> ${l[1]}</p><p><b>Central ray:</b> ${l[2]}</p><p><b>Evaluation:</b> ${l[3]}</p><button onclick="complete(${i})" ${state.lessons.includes(i)?'disabled':''}>${state.lessons.includes(i)?'Completed':'Mark complete'}</button></section>`).join('')}function complete(i){if(!state.lessons.includes(i))state.lessons.push(i);save();lessonPage()}function practice(){app.innerHTML='<h2>Practice by topic</h2>'+['All','Safety','Physics','Positioning','Patient care'].map(t=>`<button onclick="start('${t}',false)">${t}</button> `).join('')+'<p><button onclick="reviewMissed()">Review missed questions</button></p>'}
+function reviewMissed(){
+  const questions=(state.missed||[]).map(index=>Q[index]).filter(Boolean);
+  if (!questions.length) {
+    app.append(el('p','Your review queue is clear.'));
+    return;
+  }
+  start('All',false,questions);
+}
+function examPage(){app.innerHTML='<section><h2>Timed mock exam</h2><p>All available questions • 20 minutes • Results and explanations after submission. This is a short practice exam, not a full registry simulation.</p><button class="primary" onclick="start(\'All\',true)">Begin exam</button></section>'}function start(topic,timed,questions=Q.filter(q=>topic==='All'||q[0]===topic)){stop();session={qs:shuffle(questions),i:0,answers:[],timed,deadline:Date.now()+1200000};showQ();if(timed)timer=setInterval(()=>{if(!session)return;let n=Math.max(0,Math.ceil((session.deadline-Date.now())/1000));let el=document.querySelector('#clock');if(el)el.textContent=Math.floor(n/60)+':'+String(n%60).padStart(2,'0');if(!n)finish()},250)}function showQ(){let s=session,q=s.qs[s.i];app.innerHTML=`<section><div class="muted">${q[0]} • Question ${s.i+1}/${s.qs.length} <b id="clock">${s.timed?'20:00':''}</b></div><progress max="${s.qs.length}" value="${s.i}"></progress><h2>${q[1]}</h2><div class="options">${q[2].map((a,i)=>`<button onclick="answer(${i})">${a}</button>`).join('')}</div><div id="feedback"></div></section>`}function answer(i){let s=session;if(s.answers.length>s.i)return;let q=s.qs[s.i];s.answers.push(i);if(s.timed){next();return}state.attempts++;if(i===Number(q[3]))state.correct++;save();document.querySelectorAll('.options button').forEach(b=>b.disabled=true);document.querySelector('#feedback').innerHTML=`<p class="${i===Number(q[3])?'good':'bad'}">${i===Number(q[3])?'Correct!':'Correct answer: '+q[2][q[3]]}</p><p>${q[4]}</p><button class="primary" onclick="next()">Next</button>`}function next(){session.i++;if(session.i>=session.qs.length)finish();else showQ()}function finish(){stop();let s=session;if(!s)return;let correct=s.qs.filter((q,i)=>s.answers[i]===Number(q[3])).length;if(s.timed){state.attempts+=s.answers.length;state.correct+=correct;state.exams.push({score:correct,total:s.qs.length,date:new Date().toLocaleDateString()});save()}app.innerHTML=`<section><h2>Results: ${correct}/${s.qs.length}</h2><p>${Math.round(correct/s.qs.length*100)}% • ${s.answers.length} answered</p></section>`+s.qs.map((q,i)=>`<section><b>${q[1]}</b><p class="${s.answers[i]===Number(q[3])?'good':'bad'}">Your answer: ${q[2][s.answers[i]]||'Unanswered'}</p><p>Correct: ${q[2][q[3]]}. ${q[4]}</p></section>`).join('');session=null}
 let board,marked,clues,bi;function bingo(){board=shuffle(bones).slice(0,9);marked=[];clues=shuffle(board);bi=0;drawBingo()}function drawBingo(){app.innerHTML=`<section><h2>Bone Bingo</h2><p>Find the bone matching the clue. Complete any row, column or diagonal.</p><h3>${clues[bi][1]}</h3><div class="bingo">${board.map((b,i)=>`<button class="${marked.includes(i)?'marked':''}" onclick="mark(${i})" ${marked.includes(i)?'disabled':''}>${b[0]}</button>`).join('')}</div><p id="bmsg"></p></section>`}function mark(i){if(board[i]!==clues[bi]){document.querySelector('#bmsg').textContent='Try again!';return}marked.push(i);if([[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].some(line=>line.every(x=>marked.includes(x)))){state.games++;save();app.innerHTML='<section><h2>BINGO!</h2><p>Great anatomy work.</p><button onclick="bingo()">Play again</button></section>';return}bi++;drawBingo()}
-let nb,opts;function nameBone(){nb=shuffle(bones)[0];opts=shuffle([nb,...shuffle(bones.filter(b=>b!==nb)).slice(0,3)]);app.innerHTML=`<section><h2>Name That Bone</h2><p>Identify the bone from its anatomical clue.</p><h3>${nb[1]}</h3><div class="options">${opts.map((b,i)=>`<button onclick="boneAnswer(${i})">${b[0]}</button>`).join('')}</div><div id="feedback"></div></section>`}function boneAnswer(i){let ok=opts[i]===nb;state.attempts++;if(ok)state.correct++;state.games++;save();document.querySelectorAll('.options button').forEach(b=>b.disabled=true);document.querySelector('#feedback').innerHTML=`<p class="${ok?'good':'bad'}">${ok?'Correct!':'Answer: '+nb[0]}</p><button onclick="nameBone()">Next bone</button>`}function progressPage(){app.innerHTML=`<h2>Student progress</h2><div class="grid"><div class="tile"><h3>${state.attempts}</h3>Questions answered</div><div class="tile"><h3>${state.attempts?Math.round(state.correct/state.attempts*100):0}%</h3>Accuracy</div><div class="tile"><h3>${state.lessons.length}/${lessons.length}</h3>Lessons</div><div class="tile"><h3>${state.games}</h3>Game completions / rounds</div></div><section><h3>Exam history</h3>${state.exams.map(e=>`<p>${e.date}: ${e.score}/${e.total}</p>`).join('')||'No exams completed yet.'}<p class="muted">${persistent?'Progress is stored on this browser, not synced to other devices.':'Browser storage is unavailable; progress may reset.'}</p><button onclick="if(confirm('Reset all progress?')){state={attempts:0,correct:0,lessons:[],games:0,exams:[]};save();progressPage()}">Reset progress</button></section>`} const mnemonics=[["Physics", "mA makes it, TIME takes it!", "mAs = mA × seconds; both factors determine tube current-time product."], ["Physics", "15 UP, mAs CUTS IN HALF. 15 DOWN, DOUBLE AROUND!", "Approximate 15% kVp rule: compensate with half or double mAs to maintain receptor exposure; patient and system factors affect the relationship."], ["Physics", "Big spot, big gap, less sharpness!", "Larger focal spot and greater OID increase geometric unsharpness."], ["Physics", "SID minus the gap puts the source on the map!", "SOD = SID − OID."], ["Positioning", "Turn that body, make the Y — humeral head, don’t go hide!", "Scapular Y lateral: assess scapular body alignment and humeral head relationship to the glenoid. Adapt for trauma."], ["Positioning", "Open wide, line it right — let that dens come into sight!", "AP open-mouth: align lower upper-incisor margin and skull base to demonstrate dens; never force neck movement."], ["Positioning", "Drop those shoulders, stand up tall — show C7, don’t miss it all!", "Lateral cervical spine should include C7–T1 when possible; follow trauma restrictions."], ["Anatomy", "Eight in my cranium!", "Frontal, two parietals, two temporals, occipital, sphenoid and ethmoid."]];
+let nb,opts;function nameBone(){nb=shuffle(bones)[0];opts=shuffle([nb,...shuffle(bones.filter(b=>b!==nb)).slice(0,3)]);app.innerHTML=`<section><h2>Name That Bone</h2><p>Identify the bone from its anatomical clue.</p><h3>${nb[1]}</h3><div class="options">${opts.map((b,i)=>`<button onclick="boneAnswer(${i})">${b[0]}</button>`).join('')}</div><div id="feedback"></div></section>`}function boneAnswer(i){let ok=opts[i]===nb;state.attempts++;if(ok)state.correct++;state.games++;save();document.querySelectorAll('.options button').forEach(b=>b.disabled=true);document.querySelector('#feedback').innerHTML=`<p class="${ok?'good':'bad'}">${ok?'Correct!':'Answer: '+nb[0]}</p><button onclick="nameBone()">Next bone</button>`}function progressPage(){app.innerHTML=`<h2>Student progress</h2><div class="grid"><div class="tile"><h3>${Number(state.attempts)||0}</h3>Questions answered</div><div class="tile"><h3>${state.attempts?Math.round(state.correct/state.attempts*100):0}%</h3>Accuracy</div><div class="tile"><h3>${state.lessons.length}/${lessons.length}</h3>Lessons</div><div class="tile"><h3>${Number(state.games)||0}</h3>Game completions / rounds</div></div><section><h3>Exam history</h3>${state.exams.map(e=>`<p>${escapeText(e.date)}: ${Number(e.score)||0}/${Number(e.total)||0}</p>`).join('')||'No exams completed yet.'}<p class="muted">${persistent?(user?'Signed-in practice syncs to your student account.':'Guest practice saves on this device.'):'Browser storage is unavailable; progress may reset.'}</p><button onclick="if(confirm('Reset all progress?')){state=blank();save();progressPage()}">Reset progress</button></section>`} const mnemonics=[["Physics", "mA makes it, TIME takes it!", "mAs = mA × seconds; both factors determine tube current-time product."], ["Physics", "15 UP, mAs CUTS IN HALF. 15 DOWN, DOUBLE AROUND!", "Approximate 15% kVp rule: compensate with half or double mAs to maintain receptor exposure; patient and system factors affect the relationship."], ["Physics", "Big spot, big gap, less sharpness!", "Larger focal spot and greater OID increase geometric unsharpness."], ["Physics", "SID minus the gap puts the source on the map!", "SOD = SID − OID."], ["Positioning", "Turn that body, make the Y — humeral head, don’t go hide!", "Scapular Y lateral: assess scapular body alignment and humeral head relationship to the glenoid. Adapt for trauma."], ["Positioning", "Open wide, line it right — let that dens come into sight!", "AP open-mouth: align lower upper-incisor margin and skull base to demonstrate dens; never force neck movement."], ["Positioning", "Drop those shoulders, stand up tall — show C7, don’t miss it all!", "Lateral cervical spine should include C7–T1 when possible; follow trauma restrictions."], ["Anatomy", "Eight in my cranium!", "Frontal, two parietals, two temporals, occipital, sphenoid and ethmoid."]];
 function mnemonicPage(){app.innerHTML='<h2>Bone Beats & Memory Lab</h2><p>Study smarter. Not harder. Original spoken study hooks.</p>'+mnemonics.map(m=>`<section><small>${m[0]}</small><h3>${m[1]}</h3><details><summary>Learn the WHY</summary><p>${m[2]}</p></details><button onclick="speakMnemonic(${mnemonics.indexOf(m)})">Read aloud</button></section>`).join('')}
 function speakMnemonic(i){if('speechSynthesis' in window){speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(mnemonics[i][1]);u.rate=.85;speechSynthesis.speak(u)}else alert('Speech is unavailable on this browser.')}
 function dailyPage(){let day=new Date().toLocaleDateString('en-CA');let index=Math.floor(Date.now()/86400000)%Q.length;session={qs:[Q[index]],i:0,answers:[],timed:false};showQ();}
@@ -39,10 +48,15 @@ Q.push(...[["Physics", "Which factor directly controls tube current?", ["SID", "
 
 const topics=['Safety','Physics','Positioning','Patient care'];
 state.topic=state.topic||{};state.days=state.days||[];state.xp=state.xp||0;
-function record(q,ok){state.topic=state.topic||{};let t=state.topic[q[0]]||(state.topic[q[0]]={n:0,c:0});t.n++;t.c+=Number(ok);state.xp=(state.xp||0)+ (ok?10:2);state.days=state.days||[];let day=new Date().toLocaleDateString();if(!state.days.includes(day))state.days.push(day);save()}
+function record(q,ok){
+const index=Q.indexOf(q);
+const missed=Array.isArray(state.missed)?state.missed:[];
+state.missed=missed.filter(item=>item!==index);
+if (!ok && index>=0) state.missed.push(index);
+state.topic=state.topic||{};let t=state.topic[q[0]]||(state.topic[q[0]]={n:0,c:0});t.n++;t.c+=Number(ok);state.xp=(state.xp||0)+ (ok?10:2);state.days=state.days||[];let day=new Date().toLocaleDateString();if(!state.days.includes(day))state.days.push(day);save()}
 const oldAnswer=answer;answer=function(i){if(session&&!session.timed&&session.answers.length===session.i)record(session.qs[session.i],i===Number(session.qs[session.i][3]));oldAnswer(i)};
 const oldFinish=finish;finish=function(){if(session&&session.timed)session.answers.forEach((a,i)=>record(session.qs[i],a===Number(session.qs[i][3])));oldFinish()};
-const oldProgress=progressPage;progressPage=function(){oldProgress();app.innerHTML+=`<section><h2>Registry readiness practice dashboard</h2>${topics.map(t=>{let a=(state.topic||{})[t];return `<p>${t}: ${a&&a.n?Math.round(a.c/a.n*100)+'% ('+a.n+' attempts)':'Not yet assessed'}</p><progress max="100" value="${a&&a.n?a.c/a.n*100:0}"></progress>`}).join('')}<p>XP: ${state.xp||0} • Active study days: ${(state.days||[]).length}</p><p>${(state.xp||0)>=200?'🏆 Registry Explorer':(state.xp||0)>=50?'⭐ Study Starter':'Earn XP by answering questions.'}</p><p class="muted">Practice statistics are not an ARRT score or pass prediction.</p></section>`};
+const oldProgress=progressPage;progressPage=function(){oldProgress();app.innerHTML+=`<section><h2>Registry readiness practice dashboard</h2>${topics.map(t=>{let a=(state.topic||{})[t];return `<p>${t}: ${a&&a.n?Math.round(a.c/a.n*100)+'% ('+(Number(a.n)||0)+' attempts)':'Not yet assessed'}</p><progress max="100" value="${a&&a.n?a.c/a.n*100:0}"></progress>`}).join('')}<p>XP: ${state.xp||0} • Active study days: ${(state.days||[]).length}</p><p>${(state.xp||0)>=200?'🏆 Registry Explorer':(state.xp||0)>=50?'⭐ Study Starter':'Earn XP by answering questions.'}</p><p class="muted">Practice statistics are not an ARRT score or pass prediction.</p></section>`};
 function planPage(){let weak=topics.filter(t=>(state.topic||{})[t]?.n>=3).sort((a,b)=>state.topic[a].c/state.topic[a].n-state.topic[b].c/state.topic[b].n)[0];app.innerHTML=`<section><h2>Personalized study plan</h2><p>${weak?'Lowest recorded topic accuracy: '+weak:'Complete at least three questions in a topic to establish a baseline.'}</p><label>Registry date (optional) <input type="date" id="examdate"></label><button onclick="countdown()">Calculate countdown</button><p id="count"></p><h3>Choose your study mode</h3><button onclick="quickPlan(5)">Mommy Mode · 5 min</button> <button onclick="quickPlan(15)">After Dark · 15 min</button> <button onclick="quickPlan(30)">Deep Focus · 30 min</button><div id="routine"></div><button class="primary" onclick="start('${weak||'All'}',false)">Practice recommended topic</button></section>`;document.querySelector('#examdate').value=state.examdate||''}
 function countdown(){let d=document.querySelector('#examdate').value;if(!d)return;state.examdate=d;save();let n=Math.ceil((new Date(d+'T23:59:59')-Date.now())/86400000);document.querySelector('#count').textContent=n<0?'Exam date has passed.':n+' days until your exam.'}
 function quickPlan(n){document.querySelector('#routine').innerHTML=`<h3>${n}-minute routine</h3><p>${n===5?'1 min mnemonic recall · 3 min questions · 1 min error review':n===15?'3 min recall · 8 min questions · 4 min review':'5 min recall · 15 min mixed questions · 10 min error review'}</p><button onclick="page('Mnemonics')">Start recall</button>`}
@@ -56,4 +70,166 @@ function careerPage(){app.innerHTML='<h2>Career Corner & Clinical Survival</h2>'
 const oldPage=page;page=function(p){let extra={'Study Plan':planPage,'Rad Spanish':spanishPage,'Clinical Lab':clinicalPage,'Career Corner':careerPage};if(extra[p]){stop();session=null;extra[p]()}else oldPage(p)};
 document.querySelector('#nav').innerHTML+=['Study Plan','Rad Spanish','Clinical Lab','Career Corner'].map(p=>`<button onclick="page('${p}')">${p}</button>`).join('');
 const oldHome=home;home=function(){oldHome();app.innerHTML+=`<section><h2>Your next move</h2><div class="grid">${['Study Plan','Clinical Lab','Rad Spanish','Mnemonics','Cosmic Study','Progress'].map(p=>`<button onclick="page('${p}')">${p}</button>`).join('')}</div></section>`};home();
+const base='https://xoqrqncofkhosjbudrzu.supabase.co', key='sb_publishable_UY7siqkgdk3hr6hsxqRq8g_iYIJ8hBc';
+let db=null, user=null, progressSync=null;
+const syncStatus = text => document.querySelector('#sync-status').textContent = text;
+const el=(tag,text)=>{let x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x};
+const escapeText = value => el('span', String(value ?? '')).outerHTML.slice(6,-7);
+const blank=()=>({attempts:0,correct:0,lessons:[],games:0,exams:[],topic:{},days:[],xp:0});
+const localSave=save;
+save=function(){
+  if (!user) { localSave(); return; }
+  progressSync.save(state);
+};
+function cloudPage(){stop();session=null;app.replaceChildren();let box=el('section');app.append(box);box.append(el('h2','Student account'));let msg=el('p');box.append(msg);if(!db){msg.textContent='Connection unavailable. Reload to retry.';return}
+if (recovery) {
+  const form=el('form'), password=el('input'), confirm=el('button','Set new password');
+  password.type='password';
+  password.autocomplete='new-password';
+  password.minLength=8;
+  password.required=true;
+  password.setAttribute('aria-label','New password');
+  form.append(password,confirm);
+  box.append(form);
+  msg.textContent='Choose a new password for your account.';
+  form.onsubmit=async event=>{
+    event.preventDefault();
+    confirm.disabled=true;
+    try {
+      const {error}=await db.auth.updateUser({password:password.value});
+      if (error) throw error;
+      recovery=false;
+      const {data}=await db.auth.getUser();
+      if(data.user) await enter(data.user);
+      cloudPage();
+    } catch { msg.textContent='Could not update password. Request a new reset link and try again.'; }
+    finally { confirm.disabled=false; }
+  };
+  return;
+}
+if(!user){let f=el('form');let email=el('input'),pw=el('input'),name=el('input');email.type='email';email.required=true;email.placeholder='Email';pw.type='password';pw.required=true;pw.minLength=8;pw.placeholder='Password (8+ characters)';name.placeholder='Display name (optional)';for(let x of [email,pw,name]){x.style.display='block';x.style.width='100%';x.style.marginBottom='10px';x.setAttribute('aria-label',x.placeholder);f.append(x)}let login=el('button','Sign in'),signup=el('button','Create account');login.type='submit';signup.type='button';const reset=el('button','Send password reset');
+reset.type='button';
+reset.onclick=async()=>{
+  if (!email.reportValidity()) return;
+  reset.disabled=true;
+  try {
+    const {error}=await db.auth.resetPasswordForEmail(email.value,{redirectTo:location.origin+location.pathname});
+    if(error) throw error;
+    msg.textContent='If an account exists, check that email for a reset link.';
+  } catch { msg.textContent='Could not send a reset link. Try again later.'; }
+  finally { reset.disabled=false; }
+};
+f.append(login,signup,reset);box.append(f);async function auth(create){if(!f.reportValidity())return;login.disabled=signup.disabled=true;try{let r=create?await db.auth.signUp({email:email.value,password:pw.value,options:{data:{full_name:name.value},emailRedirectTo:location.origin+location.pathname}}):await db.auth.signInWithPassword({email:email.value,password:pw.value});if(r.error)throw r.error;if(r.data.session){await enter(r.data.user);cloudPage()}else msg.textContent='Check your email to confirm your account, then sign in.'}catch(e){msg.textContent=e.message}finally{login.disabled=signup.disabled=false}}f.onsubmit=e=>{e.preventDefault();auth(false)};signup.onclick=()=>auth(true);return}box.append(el('p',user.email));let out=el('button','Sign out');box.append(out);out.onclick=async()=>{await progressSync.flush();let r=await db.auth.signOut();if(r.error){msg.textContent=r.error.message;return}progressSync.close();progressSync=null;user=null;syncStatus('');state=blank();try{state={...state,...JSON.parse(localStorage.getItem('radtech-v1')||'{}')}}catch(e){}cloudPage()};const sync=el('button','Retry sync');
+box.append(sync);
+sync.onclick=async()=>{
+  sync.disabled=true;
+  try {
+    if (!progressSync.isLoaded()) {
+      const saved=await progressSync.read();
+      if(saved) state={...blank(),...saved};
+    }
+    await progressSync.flush();
+  } catch { syncStatus('Cloud progress is unavailable. Try again when connected.'); }
+  finally { sync.disabled=false; }
+};
+let history=el('button','View older snapshots');box.append(history);history.onclick=async()=>{let r=await db.from('student_progress').select('activity,score,completed_at').eq('user_id',user.id).order('completed_at',{ascending:false}).limit(30);msg.textContent=r.error?r.error.message:r.data.map(x=>x.activity+' • '+(x.score??'—')+'% • '+new Date(x.completed_at).toLocaleString()).join('\n')||'No saved snapshots.';msg.style.whiteSpace='pre-wrap'};box.append(el('p','Practice scores are self-reported, not official exam results.'))}
+async function enter(account) {
+  stop();
+  session=null;
+  progressSync?.close();
+  user=account;
+  state=blank();
+  try {
+    state={...state,...JSON.parse(localStorage.getItem('radtech-user-'+account.id)||'{}')};
+  } catch {}
+  const sync = window.launchProgress(db,account.id,syncStatus);
+  progressSync=sync;
+  syncStatus('Loading cloud progress…');
+  try {
+    const saved=await sync.read();
+    if (sync!==progressSync) return;
+    if (saved) state={...blank(),...saved};
+    if (account.user_metadata?.full_name) void db.from('profiles').upsert({id:account.id,full_name:String(account.user_metadata.full_name).slice(0,120)}).then(()=>{});
+    else sync.save(state);
+    await sync.flush();
+    if (!sync.hasPending()) syncStatus('Progress synced.');
+  } catch {
+    syncStatus('Cloud progress is unavailable. Your practice saves on this device.');
+  }
+}
+async function membershipPage() {
+  stop();
+  session=null;
+  app.replaceChildren(el('h2','Membership'));
+  const status=el('p','Practice is available on the free plan.');
+  status.setAttribute('role','status');
+  app.append(status);
+  const signedIn=user;
+  const owned=new Set();
+  const plans=[
+    ['free','Free','$0','Practice questions, games, study tools and account progress.'],
+    ['crash-course','Crash Course','$65 one time','One crash course, mentorship, job help and a consultation.'],
+    ['mentorship','Mentorship Package','$175 one time','Three crash courses, a letter of recommendation, job-search help and a consultation.']
+  ];
+  for (const [tier,title,price,description] of plans) {
+    const card=el('section');
+    card.append(el('h3',title),el('p',price),el('p',description));
+    app.append(card);
+    if (tier==='free') continue;
+    const button=el('button','Sign in to view plan access');
+    card.append(button);
+    button.onclick=cloudPage;
+    if (!signedIn) continue;
+    button.disabled=true;
+    button.textContent='Checking enrollment…';
+    void db.from('launch_entitlements').select('tier').eq('tier',tier).maybeSingle()
+      .then(({data,error})=>{
+        if (error) {
+          button.textContent='Enrollment unavailable';
+          return;
+        }
+        if (data) owned.add(tier);
+        if (owned.has(tier)) {
+          button.textContent='Test enrollment active';
+          return;
+        }
+        const testEnabled=location.search.includes('test_billing=1');
+        button.textContent=testEnabled?'Try test checkout':'Enrollment opens at launch';
+        if (!testEnabled) return;
+        button.disabled=false;
+        button.onclick=async()=>{
+          button.disabled=true;
+          try {
+            const {data,error}=await db.functions.invoke('launch-billing',{body:{tier}});
+            if (error || !data?.url) throw new Error();
+            const checkout=new URL(data.url);
+            if (checkout.origin!=='https://checkout.stripe.com') throw new Error();
+            location.assign(checkout.href);
+          } catch { status.textContent='Test checkout is unavailable.'; }
+          finally { button.disabled=false; }
+        };
+      });
+  }
+  const checkout=new URLSearchParams(location.search).get('test_checkout');
+  if (checkout==='complete') status.textContent='Test checkout returned. Refresh to check enrollment.';
+  if (checkout==='canceled') status.textContent='Test checkout canceled.';
+}
+async function library(){stop();session=null;app.replaceChildren();app.append(el('h2','Instructor library'));if(!user){app.append(el('p','Sign in to view published content.'));let b=el('button','Student account');b.onclick=cloudPage;app.append(b);return}let target=el('div');app.append(target);target.textContent='Loading…';let results=await Promise.all(['lessons','mnemonics','announcements','questions'].map(async t=>[t,await db.from(t).select('*').eq('published',true).order('id',{ascending:false}).limit(100)]));target.replaceChildren();for(let [t,r] of results){target.append(el('h3',t));if(r.error){target.append(el('p',r.error.message));continue}if(!r.data.length)target.append(el('p','No published items yet.'));for(let x of r.data){let s=el('section');s.append(el('h3',x.title||x.question));if(t==='questions'){for(let letter of ['A','B','C','D']){let b=el('button',x['option_'+letter.toLowerCase()]);b.onclick=()=>{feedback.textContent=(letter===x.correct_answer?'Correct! ':'Review: '+x.correct_answer+'. ')+(x.explanation||'')};s.append(b)}let feedback=el('p');s.append(feedback)}else{s.append(el('p',x.content||x.phrase||x.message));if(x.explanation)s.append(el('p',x.explanation))}target.append(s)}}}
+for(let [label,fn] of [['Student account',cloudPage],['Instructor library',library],['Membership',membershipPage]]){let b=el('button',label);b.onclick=fn;document.querySelector('#nav').append(b)}
+let recovery=false;
+window.addEventListener('online',()=>progressSync?.flush());
+import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/+esm').then(async ({createClient})=>{
+  db=createClient(base,key,{auth:{storageKey:'radtech-student-auth'}});
+  db.auth.onAuthStateChange((event)=>{
+    if (event==='PASSWORD_RECOVERY') {
+      recovery=true;
+      queueMicrotask(cloudPage);
+    }
+  });
+  const {data}=await db.auth.getSession();
+  if (recovery) return;
+  if (data.session) await enter(data.session.user);
+  if(new URLSearchParams(location.search).has('test_checkout'))membershipPage();
+}).catch(()=>syncStatus('Student account connection unavailable. Guest practice remains available.'));
+
 </script></html>
