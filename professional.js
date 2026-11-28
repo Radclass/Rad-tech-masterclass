@@ -11,12 +11,17 @@ function v5SetStatus(message) {
   v5Status = message;
   const status = document.getElementById('v5-sync');
   if (status) status.textContent = message;
+  syncStatus(message);
 }
 
 function v5Merge(remote, changes) {
   const next = { ...blank(), ...structuredClone(remote) };
   for (const key of v5Totals) next[key] += changes.totals[key] || 0;
   for (const key of v5Union) next[key] = [...new Set([...next[key], ...changes[key]])];
+  const missed = new Set(next.missed || []);
+  for (const item of changes.missedRemove || []) missed.delete(item);
+  for (const item of changes.missedAdd || []) missed.add(item);
+  next.missed = [...missed];
   next.exams = [...next.exams, ...changes.exams].slice(-300);
   for (const [name, increment] of Object.entries(changes.topic)) {
     const current = next.topic[name] ||= { n: 0, c: 0 };
@@ -35,6 +40,8 @@ function v5Delta(previous, current) {
     const old = previous.topic?.[name] || { n: 0, c: 0 };
     changes.topic[name] = { n: count.n - old.n, c: count.c - old.c };
   }
+  changes.missedAdd = (current.missed || []).filter(item => !(previous.missed || []).includes(item));
+  changes.missedRemove = (previous.missed || []).filter(item => !(current.missed || []).includes(item));
   if (current.examdate !== previous.examdate) changes.examdate = current.examdate;
   return changes;
 }
