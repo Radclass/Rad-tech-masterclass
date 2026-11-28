@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Rad Tech Masterclass</title><link rel="apple-touch-icon" href="icon.png"><style> *{box-sizing:border-box}body{margin:0;background:#110e18;color:#f5efff;font:16px system-ui}header,main{max-width:900px;margin:auto;padding:20px}h1,h2,h3{color:#e8c77b}h1{font-size:28px}small,p{line-height:1.6}nav{display:flex;flex-wrap:wrap;gap:8px}button,select,input{font:inherit;padding:12px;border-radius:10px;border:1px solid #8064a0;background:#34234b;color:white;cursor:pointer}button:hover,button:focus-visible{outline:2px solid #e8c77b}button.primary{background:#e8c77b;color:#18101f;font-weight:bold}section,.tile{background:#21182f;border:1px solid #48345e;border-radius:16px;padding:18px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.grid .tile{margin:0}.options{display:grid;gap:8px}.options button{text-align:left}.muted{color:#c4b6d7}.good{color:#91e0b3}.bad{color:#ffb0b0}.bingo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.bingo button{padding:14px 3px;min-height:65px}.marked{background:#e8c77b;color:#18101f}progress{width:100%;accent-color:#e8c77b}footer{padding:20px;color:#c4b6d7;text-align:center;font-size:12px}svg{max-width:100%;height:190px}button:disabled{opacity:.55;cursor:default}header{background:linear-gradient(140deg,#110e18,#332047);border-bottom:1px solid #8064a0}nav button{font-size:14px}section{box-shadow:0 8px 24px #0003}summary{cursor:pointer;color:#e8c77b;margin-bottom:12px}details{margin-bottom:12px}</style><header><small>LEARN THE WHY, NOT JUST THE WHAT • LAUNCH EDITION</small><h1>THE RAD TECH<br>MASTERCLASS</h1><nav id="nav"></nav></header><main id="app"></main><p id="sync-status" role="status" class="muted" style="text-align:center"></p><footer>Independent educational resource • Not affiliated with ARRT • Follow clinical protocols and instructor guidance.</footer><script src="launch-progress.js"></script><script>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Rad Tech Masterclass</title><link rel="apple-touch-icon" href="icon.png"><style> *{box-sizing:border-box}body{margin:0;background:#110e18;color:#f5efff;font:16px system-ui}header,main{max-width:900px;margin:auto;padding:20px}h1,h2,h3{color:#e8c77b}h1{font-size:28px}small,p{line-height:1.6}nav{display:flex;flex-wrap:wrap;gap:8px}button,select,input{font:inherit;padding:12px;border-radius:10px;border:1px solid #8064a0;background:#34234b;color:white;cursor:pointer}button:hover,button:focus-visible{outline:2px solid #e8c77b}button.primary{background:#e8c77b;color:#18101f;font-weight:bold}section,.tile{background:#21182f;border:1px solid #48345e;border-radius:16px;padding:18px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.grid .tile{margin:0}.options{display:grid;gap:8px}.options button{text-align:left}.muted{color:#c4b6d7}.good{color:#91e0b3}.bad{color:#ffb0b0}.bingo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.bingo button{padding:14px 3px;min-height:65px}.marked{background:#e8c77b;color:#18101f}progress{width:100%;accent-color:#e8c77b}footer{padding:20px;color:#c4b6d7;text-align:center;font-size:12px}svg{max-width:100%;height:190px}button:disabled{opacity:.55;cursor:default}header{background:linear-gradient(140deg,#110e18,#332047);border-bottom:1px solid #8064a0}nav button{font-size:14px}section{box-shadow:0 8px 24px #0003}summary{cursor:pointer;color:#e8c77b;margin-bottom:12px}details{margin-bottom:12px}a{color:#e8c77b}label:has(input),label:has(textarea),label:has(select){display:block;margin:12px 0}label input,label textarea,label select{display:block;max-width:100%;margin-top:5px}label textarea{width:min(100%,32rem);min-height:96px;border-radius:8px;padding:10px;font:inherit;background:#110e18;color:#f5efff;border:1px solid #8064a0}.v5-recommended{border-color:#e8c77b}@media print{body:has(.v5-certificate) *{visibility:hidden}body:has(.v5-certificate) .v5-certificate,body:has(.v5-certificate) .v5-certificate *{visibility:visible;color:#111}.v5-certificate{position:absolute;inset:1rem;text-align:center}}</style><header><small>LEARN THE WHY, NOT JUST THE WHAT • VERSION 5.0 PROFESSIONAL LAUNCH EDITION</small><h1>THE RAD TECH<br>MASTERCLASS</h1><nav id="nav"></nav></header><main id="app"></main><p id="sync-status" role="status" class="muted" style="text-align:center"></p><footer>Independent educational resource • Not affiliated with ARRT • Follow clinical protocols and instructor guidance.</footer><script src="launch-progress.js"></script><script>
 const Q=[
 ['Safety','Which action reduces occupational exposure from scatter?',['Increase distance from patient','Increase field size','Stand closer to tube','Remove shielding'],'0','Distance reduces exposure; use appropriate shielding and minimize time.'],
 ['Safety','What is the primary purpose of collimation?',['Increase scatter','Limit irradiated tissue','Increase motion','Change SID'],1,'Restricting the beam reduces irradiated tissue and scatter.'],
@@ -71,16 +71,12 @@ const oldPage=page;page=function(p){let extra={'Study Plan':planPage,'Rad Spanis
 document.querySelector('#nav').innerHTML+=['Study Plan','Rad Spanish','Clinical Lab','Career Corner'].map(p=>`<button onclick="page('${p}')">${p}</button>`).join('');
 const oldHome=home;home=function(){oldHome();app.innerHTML+=`<section><h2>Your next move</h2><div class="grid">${['Study Plan','Clinical Lab','Rad Spanish','Mnemonics','Cosmic Study','Progress'].map(p=>`<button onclick="page('${p}')">${p}</button>`).join('')}</div></section>`};home();
 const base='https://xoqrqncofkhosjbudrzu.supabase.co', key='sb_publishable_UY7siqkgdk3hr6hsxqRq8g_iYIJ8hBc';
-let db=null, user=null, progressSync=null;
+let db=null, user=null;
 const syncStatus = text => document.querySelector('#sync-status').textContent = text;
 const el=(tag,text)=>{let x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x};
 const escapeText = value => el('span', String(value ?? '')).outerHTML.slice(6,-7);
 const blank=()=>({attempts:0,correct:0,lessons:[],games:0,exams:[],topic:{},days:[],xp:0});
 const localSave=save;
-save=function(){
-  if (!user) { localSave(); return; }
-  progressSync.save(state);
-};
 function cloudPage(){stop();session=null;app.replaceChildren();let box=el('section');app.append(box);box.append(el('h2','Student account'));let msg=el('p');box.append(msg);if(!db){msg.textContent='Connection unavailable. Reload to retry.';return}
 if (recovery) {
   const form=el('form'), password=el('input'), confirm=el('button','Set new password');
@@ -119,44 +115,17 @@ reset.onclick=async()=>{
   } catch { msg.textContent='Could not send a reset link. Try again later.'; }
   finally { reset.disabled=false; }
 };
-f.append(login,signup,reset);box.append(f);async function auth(create){if(!f.reportValidity())return;login.disabled=signup.disabled=true;try{let r=create?await db.auth.signUp({email:email.value,password:pw.value,options:{data:{full_name:name.value},emailRedirectTo:location.origin+location.pathname}}):await db.auth.signInWithPassword({email:email.value,password:pw.value});if(r.error)throw r.error;if(r.data.session){await enter(r.data.user);cloudPage()}else msg.textContent='Check your email to confirm your account, then sign in.'}catch(e){msg.textContent=e.message}finally{login.disabled=signup.disabled=false}}f.onsubmit=e=>{e.preventDefault();auth(false)};signup.onclick=()=>auth(true);return}box.append(el('p',user.email));let out=el('button','Sign out');box.append(out);out.onclick=async()=>{await progressSync.flush();let r=await db.auth.signOut();if(r.error){msg.textContent=r.error.message;return}progressSync.close();progressSync=null;user=null;syncStatus('');state=blank();try{state={...state,...JSON.parse(localStorage.getItem('radtech-v1')||'{}')}}catch(e){}cloudPage()};const sync=el('button','Retry sync');
-box.append(sync);
-sync.onclick=async()=>{
-  sync.disabled=true;
-  try {
-    if (!progressSync.isLoaded()) {
-      const saved=await progressSync.read();
-      if(saved) state={...blank(),...saved};
-    }
-    await progressSync.flush();
-  } catch { syncStatus('Cloud progress is unavailable. Try again when connected.'); }
-  finally { sync.disabled=false; }
+f.append(login,signup,reset);box.append(f);async function auth(create){if(!f.reportValidity())return;login.disabled=signup.disabled=true;try{let r=create?await db.auth.signUp({email:email.value,password:pw.value,options:{data:{full_name:name.value},emailRedirectTo:location.origin+location.pathname}}):await db.auth.signInWithPassword({email:email.value,password:pw.value});if(r.error)throw r.error;if(r.data.session){await enter(r.data.user);cloudPage()}else msg.textContent='Check your email to confirm your account, then sign in.'}catch(e){msg.textContent=e.message}finally{login.disabled=signup.disabled=false}}f.onsubmit=e=>{e.preventDefault();auth(false)};signup.onclick=()=>auth(true);return}box.append(el('p',user.email));let out=el('button','Sign out');box.append(out);out.onclick=async()=>{await v5Flush(user.id);let r=await db.auth.signOut();if(r.error){msg.textContent=r.error.message;return}user=null;syncStatus('');state=blank();try{state={...state,...JSON.parse(localStorage.getItem('radtech-v1')||'{}')}}catch(e){}cloudPage()};const snapshot=el('button','Save progress snapshot');
+box.append(snapshot);
+snapshot.onclick=async()=>{
+  snapshot.disabled=true;
+  const {error}=await db.from('student_progress').insert({user_id:user.id,
+    activity:'Practice snapshot: '+state.attempts+' answers; '+state.lessons.length+' lessons; '+state.games+' games',
+    score:state.attempts?Math.round(100*state.correct/state.attempts):null});
+  msg.textContent=error?error.message:'Progress snapshot saved.';
+  snapshot.disabled=false;
 };
 let history=el('button','View older snapshots');box.append(history);history.onclick=async()=>{let r=await db.from('student_progress').select('activity,score,completed_at').eq('user_id',user.id).order('completed_at',{ascending:false}).limit(30);msg.textContent=r.error?r.error.message:r.data.map(x=>x.activity+' • '+(x.score??'—')+'% • '+new Date(x.completed_at).toLocaleString()).join('\n')||'No saved snapshots.';msg.style.whiteSpace='pre-wrap'};box.append(el('p','Practice scores are self-reported, not official exam results.'))}
-async function enter(account) {
-  stop();
-  session=null;
-  progressSync?.close();
-  user=account;
-  state=blank();
-  try {
-    state={...state,...JSON.parse(localStorage.getItem('radtech-user-'+account.id)||'{}')};
-  } catch {}
-  const sync = window.launchProgress(db,account.id,syncStatus);
-  progressSync=sync;
-  syncStatus('Loading cloud progress…');
-  try {
-    const saved=await sync.read();
-    if (sync!==progressSync) return;
-    if (saved) state={...blank(),...saved};
-    if (account.user_metadata?.full_name) void db.from('profiles').upsert({id:account.id,full_name:String(account.user_metadata.full_name).slice(0,120)}).then(()=>{});
-    else sync.save(state);
-    await sync.flush();
-    if (!sync.hasPending()) syncStatus('Progress synced.');
-  } catch {
-    syncStatus('Cloud progress is unavailable. Your practice saves on this device.');
-  }
-}
 async function membershipPage() {
   stop();
   session=null;
@@ -215,9 +184,9 @@ async function membershipPage() {
   if (checkout==='canceled') status.textContent='Test checkout canceled.';
 }
 async function library(){stop();session=null;app.replaceChildren();app.append(el('h2','Instructor library'));if(!user){app.append(el('p','Sign in to view published content.'));let b=el('button','Student account');b.onclick=cloudPage;app.append(b);return}let target=el('div');app.append(target);target.textContent='Loading…';let results=await Promise.all(['lessons','mnemonics','announcements','questions'].map(async t=>[t,await db.from(t).select('*').eq('published',true).order('id',{ascending:false}).limit(100)]));target.replaceChildren();for(let [t,r] of results){target.append(el('h3',t));if(r.error){target.append(el('p',r.error.message));continue}if(!r.data.length)target.append(el('p','No published items yet.'));for(let x of r.data){let s=el('section');s.append(el('h3',x.title||x.question));if(t==='questions'){for(let letter of ['A','B','C','D']){let b=el('button',x['option_'+letter.toLowerCase()]);b.onclick=()=>{feedback.textContent=(letter===x.correct_answer?'Correct! ':'Review: '+x.correct_answer+'. ')+(x.explanation||'')};s.append(b)}let feedback=el('p');s.append(feedback)}else{s.append(el('p',x.content||x.phrase||x.message));if(x.explanation)s.append(el('p',x.explanation))}target.append(s)}}}
-for(let [label,fn] of [['Student account',cloudPage],['Instructor library',library],['Membership',membershipPage]]){let b=el('button',label);b.onclick=fn;document.querySelector('#nav').append(b)}
+for(let [label,fn] of [['Student account',cloudPage],['Instructor library',library],['Membership',membershipPage]]){let b=el('button',label);b.onclick=()=>label==='Student account'?cloudPage():fn();document.querySelector('#nav').append(b)}
 let recovery=false;
-window.addEventListener('online',()=>progressSync?.flush());
+
 import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/+esm').then(async ({createClient})=>{
   db=createClient(base,key,{auth:{storageKey:'radtech-student-auth'}});
   db.auth.onAuthStateChange((event)=>{
@@ -230,6 +199,7 @@ import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/+esm').then(as
   if (recovery) return;
   if (data.session) await enter(data.session.user);
   if(new URLSearchParams(location.search).has('test_checkout'))membershipPage();
+  if(new URLSearchParams(location.search).get('billing')==='test-complete')v5Memberships();
 }).catch(()=>syncStatus('Student account connection unavailable. Guest practice remains available.'));
 
-</script></html>
+</script><script src="professional.js"></script></html>
